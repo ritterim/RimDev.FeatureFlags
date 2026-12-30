@@ -280,3 +280,13 @@ build/
 tools/
 build.cake
 .DS_Store
+
+# VS Code personal settings
+.vscode/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
